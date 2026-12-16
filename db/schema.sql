@@ -163,3 +163,5 @@ create table quote_routes (
 
 create index on shops (city_id, status);
 create index on quote_requests (status, created_at);
+
+-- Changes after the first version live in db/migrations/, applied in order.
