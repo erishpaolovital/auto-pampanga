@@ -1,0 +1,1162 @@
+{
+  "site": {
+    "origin": "",
+    "contact": "",
+    "launchApproved": false,
+    "affiliateHosts": []
+  },
+  "services": [
+    {
+      "id": "wash",
+      "name": "Car wash",
+      "icon": "car-front",
+      "keywords": "cleaning auto spa carwash",
+      "question": "Does the quoted wash include the wheels, mats and interior vacuum?",
+      "tip": "Confirm whether SUVs cost extra and ask how long the queue is."
+    },
+    {
+      "id": "detailing",
+      "name": "Detailing",
+      "icon": "sparkles",
+      "keywords": "auto interior ceramic coating polish detail",
+      "question": "For a cloth-seat sedan, does the quote cover seat extraction, carpets and drying?",
+      "tip": "Ask for a fixed total and the earliest dry pickup time. Confirm how the headliner and stains are handled."
+    },
+    {
+      "id": "tires",
+      "name": "Tires & wheels",
+      "icon": "disc-3",
+      "keywords": "tyres vulcanizing alignment balancing tire shop",
+      "question": "Does the quoted price cover installation, balancing and valves?",
+      "tip": "For alignment, ask which wheels are included and whether adjustments cost extra."
+    },
+    {
+      "id": "battery",
+      "name": "Batteries",
+      "icon": "battery-charging",
+      "keywords": "car battery delivery motolite",
+      "question": "What is the installed price with and without my old battery?",
+      "tip": "Confirm the exact model, warranty issuer, delivery area and any after-hours surcharge."
+    },
+    {
+      "id": "aircon",
+      "name": "Aircon",
+      "icon": "snowflake",
+      "keywords": "ac car air conditioning cooling",
+      "question": "How much is the initial diagnosis and is it credited toward the repair?",
+      "tip": "Ask for a written estimate before authorizing parts or extra work."
+    },
+    {
+      "id": "repair",
+      "name": "Auto repair",
+      "icon": "wrench",
+      "keywords": "mechanic change oil pms maintenance service garage",
+      "question": "Can you separate labor, parts and diagnostic fees on the estimate?",
+      "tip": "Ask which parts are included, when the car will be ready and what the warranty covers."
+    }
+  ],
+  "towns": [
+    "Angeles",
+    "San Fernando",
+    "Mabalacat",
+    "Mexico",
+    "Apalit",
+    "Arayat",
+    "Bacolor",
+    "Candaba",
+    "Floridablanca",
+    "Guagua",
+    "Lubao",
+    "Macabebe",
+    "Magalang",
+    "Masantol",
+    "Minalin",
+    "Porac",
+    "San Luis",
+    "San Simon",
+    "Santa Ana",
+    "Santa Rita",
+    "Santo Tomas",
+    "Sasmuan"
+  ],
+  "guides": [
+    {
+      "id": "clarkparking",
+      "title": "Clark airport parking rates and overnight budgeting",
+      "category": "Road trips",
+      "keywords": "clark airport parking clark airport parking rates and overnight budgeting check clark international airport’s posted vehicle and motorcycle rates, then compare parking with two airport transfers for your travel dates.",
+      "sections": [
+        [
+          "Published parking rates",
+          "Clark International Airport’s transportation page listed regular vehicle parking at ₱56 and overnight vehicle parking at ₱280 when checked on 24 December 2026. The separate motorcycle amounts were ₱34 regular and ₱146 overnight. Recheck the airport page before departure."
+        ],
+        [
+          "Use gate times, not flight dates",
+          "Write your expected parking entry and exit times. An early departure and a flight arriving just before midnight can put the actual exit on a different date. The headline amounts alone do not establish how partial periods, extensions or an overnight cutoff will be billed. Ask the parking operator for your exact time window."
+        ],
+        [
+          "Compare an airport ride",
+          "Suppose the operator confirms three overnight charges of ₱280 and no other parking fees. That makes ₱840. With hypothetical round-trip fuel of ₱300 and no tolls, driving costs ₱1,140. Two hypothetical transfers at ₱650 each total ₱1,300. One extra ₱280 charge would reverse the result."
+        ],
+        [
+          "Make a return plan",
+          "Save a photo of the parking area marker and keep the ticket secure. Allow time for baggage collection and the walk back to the vehicle. A posted fee is not a reservation or confirmation of an available space."
+        ]
+      ],
+      "next": "fuel",
+      "photo": 2,
+      "slug": "clark-airport-parking",
+      "description": "Check Clark International Airport’s posted vehicle and motorcycle rates, then compare parking with two airport transfers for your travel dates.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://clarkinternationalairport.com/transportation/"
+      ],
+      "primary": "clark airport parking",
+      "related": [
+        "drive",
+        "nlexfees"
+      ]
+    },
+    {
+      "id": "batteryprice",
+      "title": "Motolite battery prices — compare the right variant",
+      "category": "Buying guide",
+      "keywords": "motolite battery price motolite battery prices compare the right variant use a motolite gold listing as a reference, match the correct battery to your vehicle and compare delivered totals with and without trade-in.",
+      "sections": [
+        [
+          "Start with the exact battery",
+          "A search for “Motolite Gold” can lead to more than one configuration. Give the seller the year, make, model, engine and any start-stop system. Request a written match for the required battery technology, case size and terminal layout. A familiar brand name alone does not confirm fit."
+        ],
+        [
+          "What an online price tells you",
+          "On 24 December 2026, Motolite’s Gold page displayed ₱5,980 for NS40/B20, ₱6,750 for NS60/B24 and ₱7,520 for 2SM/D26/N50. Treat that as a dated listing observation only. Other variants, delivery conditions and trade-in terms may change what you pay in Pampanga. Confirm the price shown after selecting the correct configuration."
+        ],
+        [
+          "Get both totals",
+          "Ask for the installed cost if you keep your old battery, then ask for the installed cost if you surrender it. Motolite describes a trade-in as an exchange that typically earns a discount. If the seller already applied that discount, subtracting it again will understate your bill."
+        ],
+        [
+          "Compare after-sales terms",
+          "Ask for the warranty period applicable to your precise purchase and vehicle use, proof required and where to claim locally. Save the quote with the product code and final receipt together. A lower price for a different battery is a different offer."
+        ]
+      ],
+      "next": "battery",
+      "photo": 1,
+      "slug": "motolite-battery-price",
+      "description": "Use a Motolite Gold listing as a reference, match the correct battery to your vehicle and compare delivered totals with and without trade-in.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.motolite.com/products/motolite-gold?variant=43277608812792",
+        "https://www.motolite.com/pages/battery-sizes",
+        "https://www.motolite.com/blogs/article/car-battery-trade-in"
+      ],
+      "primary": "motolite battery price",
+      "related": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "inflator",
+      "title": "Portable tire inflator guide for Philippine drivers",
+      "category": "Buying guide",
+      "keywords": "tire inflator portable tire inflators what matters beyond psi compare cordless and vehicle-powered inflators for routine top-ups. check pressure units, hose reach, charging and the maker’s test conditions.",
+      "sections": [
+        [
+          "Before an early NLEX trip",
+          "For a routine top-up at home, check cold pressure against the vehicle placard. A small cordless pump can be convenient if you keep it charged. For several tires, compare the continuous run time with the time needed per wheel. If a tire has a sidewall bulge, visible damage or rapid pressure loss, stop and arrange professional help. A pump cannot make it safe to drive."
+        ],
+        [
+          "Ask for a comparable demonstration",
+          "“What tire size did you use, how much did pressure rise, and how many tires did you finish before the pump needed a rest?” Skip the upgrade if your current pump reaches every valve and still agrees with a reliable gauge."
+        ],
+        [
+          "Match the test to your tires",
+          "A seller’s headline inflation time means little without tire size, starting pressure and target pressure. A small top-up and a large pressure increase are different jobs. Ask for a test close to your tire size and check how long the unit may run before it needs a cooling break."
+        ],
+        [
+          "Cordless or plug-in?",
+          "A cordless model avoids routing a lead around an SUV. It also needs a charging routine. For a plug-in model, check the device requirements against the socket rating in your vehicle manual. Measure the path from the socket to the farthest wheel with enough slack to attach the hose."
+        ],
+        [
+          "What automatic stop actually does",
+          "Xiaomi’s Portable Electric Air Compressor 2 supports a pressure setting and automatic shutoff. Its Philippine FAQ describes Type-C charging. Use the cold pressure specified for your vehicle and axle. A preset cannot identify your car’s load or recommended pressure."
+        ],
+        [
+          "What to verify at handover",
+          "Confirm that the connector fits, the display shows your preferred unit and a separate reliable gauge gives a consistent reading. A tire repeatedly losing pressure deserves professional inspection. This guide compares published features and does not rate puncture repair capability or emergency performance."
+        ]
+      ],
+      "next": "tires",
+      "photo": 2,
+      "slug": "portable-tire-inflator",
+      "description": "Compare cordless and socket-powered inflators by reach, top-up time and cooling breaks.",
+      "status": "approved",
+      "updated": "2026-12-27",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.mi.com/ph/product/xiaomi-portable-electric-air-compressor-2/",
+        "https://www.mi.com/ph/support/faq/details/KA-39582/",
+        "https://www.nhtsa.gov/vehicle-safety/tires"
+      ],
+      "primary": "portable tire inflator",
+      "related": [
+        "gauge",
+        "tiresbuy"
+      ]
+    },
+    {
+      "id": "washmenu",
+      "title": "How to choose a car wash in Pampanga",
+      "category": "Car care",
+      "keywords": "car wash near me how to choose a car wash in pampanga compare basic washes, cabin cleaning and extras before you queue in pampanga. use one short message to confirm the total for your vehicle.",
+      "sections": [
+        [
+          "Ask what happens inside the car",
+          "If all you need is a clean windshield and exterior before a drive, ask for an exterior wash and drying. If the problem is sand on the back seats, the crucial question is whether the shop will vacuum the seats as well as the mats. A nearby wash can be a poor fit even when the queue is short."
+        ],
+        [
+          "Read the menu like a checklist",
+          "BigBert’s published service menu illustrates how a wash can combine shampoo, vacuuming, glass cleaning and dashboard dusting. That menu is a historical example from outside Pampanga. A package with the same name in Angeles may cover different work. Ask which glass surfaces are included and whether removing mud costs extra."
+        ],
+        [
+          "Compare the trip as well as the ticket",
+          "Suppose a wash costs ₱200 around the corner or ₱160 with a 12 km detour. At 10 km/L and ₱60/L, the detour alone costs ₱72. The cheaper wash now costs ₱232 before counting your time. Substitute your own distance and fuel price."
+        ],
+        [
+          "A message to send before leaving",
+          "“Magkano po para sa [model]? Kasama ba ang vacuum sa upuan, linis ng salamin sa loob at pagpapatuyo? Ilan po ang nakapila ngayon?” If the car has a coating, mention the product and ask whether the shop can follow its care instructions."
+        ]
+      ],
+      "next": "wash",
+      "photo": 0,
+      "slug": "car-wash-pampanga",
+      "description": "Compare basic washes, cabin cleaning and extras before you queue in Pampanga. Use one short message to confirm the total for your vehicle.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.bigberts.com/pricelist/2023pricelistv1.pdf#page=1",
+        "https://gtechniq.com/how-to-wash-a-ceramic-coated-car/"
+      ],
+      "primary": "car wash near me",
+      "related": [
+        "kitguide",
+        "detailcost"
+      ]
+    },
+    {
+      "id": "dashcam",
+      "title": "Dash cam guide: front, rear and parking mode costs",
+      "category": "Buying guide",
+      "keywords": "gear camera accessories storage product shopping",
+      "sections": [
+        [
+          "Disclosure",
+          "This guide has no affiliate links today. If we add them, we may earn a commission, and we’ll say so here."
+        ],
+        [
+          "Before you buy",
+          "Match the listing’s exact variant: front only or front and rear, memory card, parking kit. Confirm rear cable length and who installs it. Ask who handles warranty claims."
+        ],
+        [
+          "Which trip do you want to record?",
+          "For a daily drive from Angeles to Clark, a front camera records what happens ahead. If you also need to see a vehicle approaching from behind, choose a front and rear kit. Ask for a rear clip through glass with tint similar to yours. A cabin camera aimed at passengers serves a different purpose."
+        ],
+        [
+          "Does the camera need to run while parked?",
+          "If you park on the street, ask what triggers a recording and whether the clip includes the seconds before an impact. Check the manual for a compatible power kit and battery protection. A camera that shuts off with the ignition cannot cover a whole night on its own. If you only need road footage, leave the parking kit out of the quote."
+        ],
+        [
+          "Compare two quotes on equal terms",
+          "Write down the delivered price of the exact variant. Add any missing card, rear camera, cable, parking power supply and fitting fee. Compare that total with an installed bundle. Ask the installer to keep the mount clear of your view and the wiring clear of airbag deployment paths and pedals."
+        ],
+        [
+          "What does a dual kit include?",
+          "DDPAI lists a rear camera and a 6 m rear cable in the N2 Dual box. It supports microSD cards up to 256 GB, and parking monitoring requires a hardwire kit. We have not tested this model. Check whether your seller includes a card and the correct kit."
+        ],
+        [
+          "When to skip an upgrade",
+          "If your current camera still records clearly and saves files reliably, keep it. Before replacing it, check whether a new memory card or mount would solve the problem."
+        ],
+        [
+          "Try retrieving a clip",
+          "Ask for a demonstration of how to locate, save and replay a short clip. Check whether you need an app, an account or a subscription. Have the seller separate the device warranty from workmanship coverage."
+        ],
+        [
+          "Our scope",
+          "This checklist uses manufacturer materials. We have not tested or ranked camera models. Any commissioned shopping links are disclosed separately."
+        ]
+      ],
+      "next": "repair",
+      "photo": 1,
+      "slug": "dashcam-buying-checklist",
+      "description": "Compare front-only and dual cameras, parking power and the full installed price before choosing a dash cam.",
+      "status": "approved",
+      "updated": "2026-12-27",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.ddpai.com/ph/dash-cams/n2-dual/"
+      ],
+      "primary": "dash cam",
+      "related": [
+        "memorycard",
+        "installcam"
+      ]
+    },
+    {
+      "id": "nlexfees",
+      "title": "How to check NLEX toll fees from Pampanga",
+      "category": "Road trips",
+      "keywords": "nlex toll fee how to check nlex toll fees from pampanga use the mpt drivehub calculator for a pampanga trip. check the correct entry, exit, vehicle class and return route before loading your rfid.",
+      "sections": [
+        [
+          "Start with the ramps, not just the destination",
+          "For a San Fernando to Philippine Arena trip, a venue name alone leaves a question unanswered. Which exit will you use on the event date? Check the current access instructions and route map, then write down the expressway entry and exit. Do the same for the return because event routing can change."
+        ],
+        [
+          "Use the operator’s calculator",
+          "Open MPT DriveHub and select the toll fee calculator. Choose the vehicle class, expressway, origin and destination that match your route. Check each separate toll road if the result does not cover the whole drive. The linked explainer includes a historical rate table. Use the calculator’s current result for your actual journey."
+        ],
+        [
+          "Build a two-line budget",
+          "Write one row for each direction with the ramps, time checked and amount. If a calculator returns ₱140 going out and ₱160 coming back, enter ₱300 as total tolls in the trip tool. These sample numbers illustrate unequal routes and are not an Arena toll quote."
+        ],
+        [
+          "Reconcile before leaving",
+          "Check which account will be debited, then compare its available balance with the amount required. Keep parking outside your toll estimate. A round-trip multiplier belongs on distance when the distances match. It should not be applied again to tolls already added together."
+        ]
+      ],
+      "next": "fuel",
+      "photo": 2,
+      "slug": "nlex-toll-fee-pampanga",
+      "description": "Use the MPT DriveHub calculator for a Pampanga trip. Check the correct entry, exit, vehicle class and return route before loading your RFID.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://mptdrivehub.com.ph/function/rfid-contactless-toll-fee-calculator-function",
+        "https://www.easytrip.ph/about-us/how-to-check-easytrip-rfid-card-load-balance"
+      ],
+      "primary": "nlex toll fee",
+      "related": [
+        "easytrip",
+        "clarkparking"
+      ]
+    },
+    {
+      "id": "tiresbuy",
+      "title": "Finding a tire shop in Pampanga — the fitted price",
+      "category": "Buying guide",
+      "keywords": "tire shop near me finding a tire shop in pampanga the fitted price ask for an installed tire price in pampanga. compare fitment, mounting, balancing, valve charges and warranty support across shops.",
+      "sections": [
+        [
+          "Take one photo before you call",
+          "Photograph the tire information label and record the vehicle year and variant. If the current wheels differ from the original ones, tell the shop. Ask a qualified fitter to confirm approved size, load and speed requirements before accepting a substitute simply because it is in stock."
+        ],
+        [
+          "Request an identical quote from each shop",
+          "“May stock po ba kayo ng [model at size]? Magkano ang total para sa apat, kasama na ang kabit, balancing, valves at disposal? May separate fee po ba sa alignment?” Ask for the precise tire line and quantity in writing. A single brand can have several lines in the same size."
+        ],
+        [
+          "Multiply before choosing",
+          "For illustration, four ₱3,400 tires plus ₱250 installation per wheel total ₱14,600. Four at ₱3,600 fitted total ₱14,400. The higher shelf price saves ₱200 if the tires and included work really match. Ask whether any valve or sensor service costs extra."
+        ],
+        [
+          "Plan for a later claim",
+          "Keep the invoice and ask who inspects a warranty complaint, which documents are required and whether the shop can handle it locally. A bargain across the province may require another journey for inspection."
+        ]
+      ],
+      "next": "tires",
+      "photo": 2,
+      "slug": "tire-shop-pampanga",
+      "description": "Ask for an installed tire price in Pampanga. Compare fitment, mounting, balancing, valve charges and warranty support across shops.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.michelin.com.ph/auto/advice/tire-care/tire-shop-selection",
+        "https://www.michelin.com.ph/auto/advice/tire-basics/change-tire-size",
+        "https://www.nhtsa.gov/vehicle-safety/tires"
+      ],
+      "primary": "tire shop near me",
+      "related": [
+        "alignment",
+        "inflator"
+      ]
+    },
+    {
+      "id": "ceramic",
+      "title": "Ceramic coating in Pampanga — compare the full cost",
+      "category": "Car care",
+      "keywords": "ceramic coating price ceramic coating in pampanga compare the full cost ask a pampanga installer about paint correction, coating identity and maintenance before comparing warranties or multi-year packages.",
+      "sections": [
+        [
+          "What are you trying to improve?",
+          "If your main complaint is visible scratches, ask the installer to point out what preparation can improve before discussing the coating. Gtechniq explains that hard objects can still scratch through a coated surface. Photograph existing marks together so you have a shared record."
+        ],
+        [
+          "Ask for a product name and a written promise",
+          "CARPRO describes an 18–24 month durability claim for CQUARTZ UK 3.0. That is a claim for one formulation. It does not establish a warranty for a different product or entitle you to a free reapplication. Ask which surfaces are covered, what counts as failure and who handles a claim."
+        ],
+        [
+          "Price the required visits",
+          "Compare two hypothetical packages over the same two years. An ₱8,000 application with four required ₱800 follow-ups totals ₱11,200. A ₱10,500 quote that includes those visits costs ₱700 less. Check whether each visit includes washing, inspection or renewal and whether missing one changes coverage."
+        ],
+        [
+          "Before you collect the car",
+          "Get the product-specific waiting period before the first wash, recommended cleaning products and the next inspection date in writing. If the seller cannot name the product or explain exclusions, leave the durability claim out of your comparison."
+        ]
+      ],
+      "next": "detailing",
+      "photo": 0,
+      "slug": "ceramic-coating-pampanga",
+      "description": "Ask a Pampanga installer about paint correction, coating identity and maintenance before comparing warranties or multi-year packages.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://carpro.global/product/cq_uk/",
+        "https://gtechniq.com/ceramic-coating-scratch-resistance-compared/",
+        "https://gtechniq.com/how-to-wash-a-ceramic-coated-car/"
+      ],
+      "primary": "ceramic coating price",
+      "related": [
+        "vacuum",
+        "washmenu"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Car battery delivery in Pampanga — what to confirm",
+      "category": "Service guide",
+      "keywords": "motolite delivery car battery delivery in pampanga what to confirm prepare a battery delivery request for angeles, mexico or san fernando. confirm coverage, testing, trade-in and the final charge before dispatch.",
+      "sections": [
+        [
+          "Call with a location the driver can use",
+          "Motolite advertises Express Hatid delivery and installation in Pampanga. Start from its official provincial page. Confirm the barangay, a nearby landmark and access restrictions directly with dispatch. Coverage information alone does not guarantee that a particular battery or technician is available now."
+        ],
+        [
+          "Ask what happens if the battery passes",
+          "Describe what happened when you tried to start the car. Ask whether the visit includes testing, what you pay if no replacement is needed and whether there is a separate call-out charge. A car that will not start has more than one possible cause."
+        ],
+        [
+          "A short dispatch message",
+          "“Nasa [barangay, city] po ako. Ang sasakyan ay [year, model, engine]. May testing po ba bago palitan? Magkano ang total kasama ang delivery, installation at trade-in? Kung walang papalitan, may babayaran po ba?” Give an exact pin privately once you have confirmed the provider."
+        ],
+        [
+          "Close the job properly",
+          "Check the agreed model and amount against the receipt. If the old battery is collected, have the trade-in recorded. Ask which branch handles a later claim and keep its contact details. AutoPampanga does not dispatch a vehicle or accept payment."
+        ]
+      ],
+      "next": "battery",
+      "photo": 1,
+      "slug": "car-battery-delivery-pampanga",
+      "description": "Prepare a battery delivery request for Angeles, Mexico or San Fernando. Confirm coverage, testing, trade-in and the final charge before dispatch.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.motolite.com/pages/pampanga",
+        "https://www.motolite.com/blogs/article/car-battery-trade-in",
+        "https://www.motolite.com/pages/battery-sizes"
+      ],
+      "primary": "motolite delivery",
+      "related": [
+        "batteryprice"
+      ]
+    },
+    {
+      "id": "vacuum",
+      "title": "Car vacuum cleaner guide for seats, mats and cargo areas",
+      "category": "Buying guide",
+      "keywords": "car vacuum which car vacuum fits your cleanup routine? compare handheld car vacuum attachments, working time and filter availability for crumbs, pet hair and floor mats before paying for extra power.",
+      "sections": [
+        [
+          "After a weekend at the beach",
+          "Sand in a seat rail calls for a narrow tip. Loose dirt across a cargo mat needs wider coverage. If your household vacuum reaches the car and has both attachments, try it before buying another machine. For condo parking without an outlet, check cordless runtime on high and where you can recharge."
+        ],
+        [
+          "Ask about the next filter",
+          "“Can you show the filter code, its replacement price and how to clean it?” Compare the delivered tool plus one spare filter. Treat a washable filter and permission to pick up liquid as two separate claims."
+        ],
+        [
+          "Choose the mess you clean most often",
+          "For crumbs around a child seat, check whether the narrow nozzle can reach between the cushion and door. For hair worked into fabric, ask the seller to demonstrate the brush on similar material. For an entire family vehicle, consider whether you can finish the third row and mats before recharging."
+        ],
+        [
+          "Read two parts of the spec sheet together",
+          "Xiaomi lists the Mi Vacuum Cleaner Mini main unit at approximately 0.5 kg and includes crevice and brush nozzles. Its advertised 30 minutes refers to standard mode. Ask for the runtime at the setting you plan to use. A motor wattage figure alone does not tell you how much debris a pass will remove."
+        ],
+        [
+          "Check the parts you will buy twice",
+          "Search for a replacement filter by exact model before ordering. Ask whether the listing includes the charging cable and whether a local seller can supply another dust cup. If you need to collect liquid, look for explicit wet-use approval in the manual."
+        ],
+        [
+          "Try a five-minute test",
+          "With permission, try one seat seam, one mat corner and one door pocket. Count repeated passes and check whether emptying the cup scatters dust. If you need a second machine for most of the work, a handheld is an occasional convenience. We have not bench-tested this model."
+        ]
+      ],
+      "next": "detailing",
+      "photo": 0,
+      "slug": "car-vacuum-buying-guide",
+      "description": "Match the nozzle, runtime and replacement filter to the mess you actually clean.",
+      "status": "approved",
+      "updated": "2026-12-27",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.mi.com/ph/product/mi-vacuum-cleaner-mini/specs/",
+        "https://www.mi.com/ph/product/mi-vacuum-cleaner-mini/"
+      ],
+      "primary": "car vacuum cleaner",
+      "related": [
+        "washmenu",
+        "kitguide"
+      ]
+    },
+    {
+      "id": "easytrip",
+      "title": "Easytrip RFID balance — how much should you load?",
+      "category": "Road trips",
+      "keywords": "rfid balance easytrip rfid balance how much should you load? check the correct easytrip vehicle account, subtract the available balance from your planned tolls and verify that the reload has posted.",
+      "sections": [
+        [
+          "Check the account attached to the car",
+          "Easytrip’s official balance guide lists its website and MPT DriveHub as ways to check your account. In the app, choose the relevant vehicle and read its remaining balance. If you manage a family car and a work vehicle, compare the vehicle details before using the number in your budget."
+        ],
+        [
+          "Work out the shortfall",
+          "Add the tolls expected to be charged to that account in both directions. Add any margin you choose, subtract the available balance and use zero if the result is negative. Keep separate calculations for balances that are billed separately."
+        ],
+        [
+          "A worked example",
+          "Imagine ₱460 of planned tolls, a personal ₱100 reserve and ₱215 already available. Your target balance is ₱560, leaving ₱345 to add. Choose an available reload amount that covers that gap. The reserve is your choice. The road cost in this example remains ₱460."
+        ],
+        [
+          "Verify the credit",
+          "Save the transaction reference and check the balance through the official channel before relying on the reload. If your payment and account disagree, compare the account numbers and contact the provider with the reference. Do not post your card details, screenshots or login codes in a public group. This site never needs your credentials."
+        ]
+      ],
+      "next": "fuel",
+      "photo": 2,
+      "slug": "easytrip-rfid-balance",
+      "description": "Check the correct Easytrip vehicle account, subtract the available balance from your planned tolls and verify that the reload has posted.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.easytrip.ph/about-us/how-to-check-easytrip-rfid-card-load-balance",
+        "https://easytrip.ph/about-us/how-to-load-and-reload-an-easytrip-rfid-card",
+        "https://mptdrivehub.com.ph/function/rfid-contactless-toll-fee-calculator-function"
+      ],
+      "primary": "rfid balance",
+      "related": [
+        "clarkparking",
+        "drive"
+      ]
+    },
+    {
+      "id": "installcam",
+      "title": "Dashcam installation in Pampanga — a quote checklist",
+      "category": "Service guide",
+      "keywords": "dashcam installation dashcam installation in pampanga a quote checklist compare plug-in, rear camera and parking-mode installation charges. ask for playback and power checks before leaving the installer.",
+      "sections": [
+        [
+          "Choose when the camera must record",
+          "If you only want footage while driving, ask whether the supplied power lead meets your needs and where it will run. If you want recording while parked, ask how that exact unit receives power after shutdown and what protection the installer proposes for the vehicle battery."
+        ],
+        [
+          "Check the accessory code",
+          "70mai lists a separately sold hardwire kit for A510 parking surveillance. Ask the installer to match the kit to your model and confirm local feature support in writing."
+        ],
+        [
+          "Compare two labor lines",
+          "Ask for front-only labor, the additional rear-camera charge and a separate price for any hardwire kit and its installation. Mention whether the rear glass rises with a hatch. Confirm how the installer will avoid obstructing visibility, airbags and moving trim. Use a qualified installer for electrical work."
+        ],
+        [
+          "A handover test you can watch",
+          "While parked, ask the installer to replay a front clip and a rear clip if fitted. Verify the displayed time and ask them to demonstrate the agreed parking behavior. Leave with the app paired to your own account and separate contacts for hardware and workmanship issues."
+        ]
+      ],
+      "next": "repair",
+      "photo": 1,
+      "slug": "dashcam-installation-pampanga",
+      "description": "Compare plug-in, rear camera and parking-mode installation charges. Ask for playback and power checks before leaving the installer.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.70mai.com/ph/a510/",
+        "https://www.70mai.com/us/a510/"
+      ],
+      "primary": "dashcam installation",
+      "related": [
+        "dashcam",
+        "memorycard"
+      ]
+    },
+    {
+      "id": "airservice",
+      "title": "Car aircon repair in Pampanga — before you pay",
+      "category": "Service guide",
+      "keywords": "car aircon repair near me car aircon repair in pampanga before you pay tell a technician when cooling changes, separate diagnosis from parts and ask for a written repair estimate before approving work.",
+      "sections": [
+        [
+          "Weak airflow and warm air are different observations",
+          "Start with what you can describe from the driver’s seat. Does the fan sound normal while very little air reaches you? Is the airflow strong but warm? Does either change after the vehicle has been parked in the sun? Write down when the change started. These details help a technician reproduce the complaint."
+        ],
+        [
+          "Why the first check matters",
+          "DENSO explains that a restricted cabin filter can reduce airflow. That gives the shop one possible item to inspect. It cannot tell you whether a particular car needs a new compressor, refrigerant work or a filter. Ask which finding supports each proposed repair."
+        ],
+        [
+          "Set the authorization boundary",
+          "“Magkano ang diagnosis lang? Paki-message muna ang findings at estimate bago may palitan.” Ask whether the diagnostic fee is credited to the repair. On an example ₱4,000 job with a ₱500 diagnostic fee, paying the fee twice changes your total from ₱4,000 to ₱4,500."
+        ],
+        [
+          "Agree on the pickup check",
+          "Ask the shop to show what changed under conditions similar to your complaint and to list the work and warranty on the receipt. If the fault occurs only after an extended drive, agree on how to report a recurrence. Leave refrigerant handling to qualified technicians."
+        ]
+      ],
+      "next": "aircon",
+      "photo": 0,
+      "slug": "car-aircon-repair-pampanga",
+      "description": "Tell a technician when cooling changes, separate diagnosis from parts and ask for a written repair estimate before approving work.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.denso-am.eu/news/the-hidden-link-how-a-clogged-cabin-air-filter-strains-your-vehicles-a-c-compressor",
+        "https://toyota.com.ph/express-maintenance",
+        "https://fairtrade.dti.gov.ph/services/accreditation/"
+      ],
+      "primary": "car aircon repair near me",
+      "related": [
+        "airclean",
+        "oilchange"
+      ]
+    },
+    {
+      "id": "kitguide",
+      "title": "A simple car wash kit for home use",
+      "category": "Buying guide",
+      "keywords": "car wash near me a simple car wash kit for home use choose car shampoo, a wash mitt and a drying towel. compare a home kit with your regular wash using cost per use and available space.",
+      "sections": [
+        [
+          "Start with where you will wash",
+          "A starter kit makes sense if you have a permitted area with water, shade and somewhere to dry your towels. If your parking space does not allow washing, a large kit may sit unused. For occasional spot cleaning, ask your usual shop what it already provides before buying supplies."
+        ],
+        [
+          "Three items worth comparing",
+          "Meguiar’s Gold Class G7164 is a shampoo and conditioner for automotive paint. The X210200 Hybrid Wash Mitt is a separate wash tool, while the X2000 Water Magnet is a drying towel. These product codes illustrate three different jobs. A bundle with several small polishing cloths can still leave you without a suitable drying towel."
+        ],
+        [
+          "Read the label before buying a larger bottle",
+          "Check the dilution instructions, the bottle volume and any restrictions from your coating installer. Divide the bottle volume by the amount specified for your bucket. A hypothetical 1,000 mL bottle used at 50 mL per wash yields 20 washes. Those numbers illustrate the calculation only."
+        ],
+        [
+          "Find your break-even point",
+          "If reusable tools cost ₱900 and each wash saves ₱100 after water, shampoo and laundry, the ninth wash covers the tools. If that takes a year, consider whether you will store, wash and dry the kit that long. This is a specifications-based buying guide."
+        ]
+      ],
+      "next": "wash",
+      "photo": 0,
+      "slug": "car-wash-kit",
+      "description": "Choose car shampoo, a wash mitt and a drying towel. Compare a home kit with your regular wash using cost per use and available space.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.meguiars.com/products/automotive/paint/meguiars-gold-class-car-wash-shampoo-conditioner-g7164-64oz",
+        "https://www.meguiars.com/products/automotive/accessories/meguiars-hybrid-wash-mitt-x210200-1pc",
+        "https://www.meguiars.com/products/automotive/accessories/meguiars-water-magnet-microfiber-drying-towel-x2000-1pc",
+        "https://gtechniq.com/how-to-wash-a-ceramic-coated-car/"
+      ],
+      "primary": "car wash near me",
+      "related": [
+        "detailcost",
+        "interior"
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "How to compare interior detailing quotes",
+      "category": "Car care",
+      "keywords": "seat cleaning price sedan",
+      "sections": [
+        [
+          "Start with the same car",
+          "Tell each shop the vehicle size, upholstery and condition. For example, ask about a five-seat sedan with cloth seats and everyday dirt. Mention pet hair, odors or water damage separately so the quote reflects the actual work."
+        ],
+        [
+          "Compare the work behind the price",
+          "One shop might quote a vacuum and surface wipe. Another may include seat extraction, carpets and drying. Ask each to mark seats, mats, headliner, door trims and stain treatment as included, extra or excluded. Ask whether any fee can change after inspection."
+        ],
+        [
+          "Check when you can drive home",
+          "A four-hour service slot may leave you waiting for the seats to dry. Ask for a dry pickup time, then factor in the cost of a second trip if you need to return tomorrow."
+        ],
+        [
+          "Get it in writing",
+          "Keep the quote date, final price and exclusions together. Reconfirm before booking. The comparison tool flags differences in seat coverage. You still need to compare the other inclusions yourself."
+        ]
+      ],
+      "next": "compare",
+      "photo": 0,
+      "slug": "interior-detailing-quotes",
+      "description": "Tell each shop the vehicle size, upholstery and condition.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.bigberts.com/pricelist/2023pricelistv1.pdf#page=1"
+      ],
+      "primary": "interior detailing",
+      "related": [
+        "ceramic",
+        "vacuum"
+      ]
+    },
+    {
+      "id": "alignment",
+      "title": "Wheel alignment or balancing? What to ask the shop",
+      "category": "Service guide",
+      "keywords": "wheel alignment wheel alignment or balancing? what to ask the shop understand the difference between wheel alignment and balancing, then ask for a useful inspection and a written price before authorizing work.",
+      "sections": [
+        [
+          "Two jobs that sound similar",
+          "Alignment concerns the angles of the wheels relative to the vehicle and road. Balancing addresses uneven distribution of weight around the tire and wheel assembly. A tire purchase that includes balancing may still carry a separate alignment charge."
+        ],
+        [
+          "Describe the observation",
+          "Say whether the steering wheel sits off-center, the car pulls, you noticed uneven tread wear or a vibration appeared after a wheel change. Tell the technician when it began and what work was recently done. Overlapping symptoms make a short online description a poor basis for ordering a specific repair."
+        ],
+        [
+          "Ask what the quoted fee covers",
+          "An alignment check may measure angles without covering adjustments. Ask which axles are measured, what can be adjusted on your model and whether a second inspection is included after parts work. For balancing, ask how many wheels the price covers."
+        ],
+        [
+          "Leave with evidence",
+          "Ask the technician to explain the before-and-after measurements against the specifications for your vehicle. If they recommend another repair, request its cost and the reason separately. For sudden severe vibration or compromised steering, arrange professional assistance before continuing to drive."
+        ]
+      ],
+      "next": "tires",
+      "photo": 2,
+      "slug": "wheel-alignment-vs-balancing",
+      "description": "Understand the difference between wheel alignment and balancing, then ask for a useful inspection and a written price before authorizing work.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.michelin.com.ph/auto/advice/tire-care/wheel-alignment-wheel-balancing",
+        "https://www.michelin.com.ph/auto/advice/tire-care/tire-shop-selection"
+      ],
+      "primary": "wheel alignment",
+      "related": [
+        "inflator",
+        "gauge"
+      ]
+    },
+    {
+      "id": "airclean",
+      "title": "Car aircon cleaning or a new cabin filter?",
+      "category": "Buying guide",
+      "keywords": "car aircon cleaning car aircon cleaning or a new cabin filter? know what a cleaning package includes, check cabin filter fit and avoid paying twice for the same job at your next service.",
+      "sections": [
+        [
+          "Read the invoice before ordering a filter",
+          "Find the last service receipt and look for “inspected,” “cleaned” or “replaced.” Those words describe different work. If a part was replaced, note the part number and date. Check the vehicle manual for the correct service interval rather than relying on a generic mileage posted by a seller."
+        ],
+        [
+          "Ask which components the package covers",
+          "Toyota Philippines describes its Air Care service as cleaning with dedicated equipment and a cleaning agent. A shop using the word “cleaning” might be quoting a different procedure. Ask for an itemized scope, whether a replacement cabin filter is included and whether the price includes installation."
+        ],
+        [
+          "Buying the part yourself",
+          "Give the seller your model year and exact variant. Ask for a catalog match and a photo of the part-number label. Confirm returns for an unopened mismatch and ask the installer about customer-supplied parts before ordering. A cheaper filter can cost more if a separate fitting fee applies."
+        ],
+        [
+          "When to book diagnosis instead",
+          "DENSO notes that a blocked filter can restrict air movement. If your concern is intermittent cooling or a problem that persists after a recent service, describe the symptoms and ask for diagnosis. Another cleaning package may leave the original problem unresolved."
+        ]
+      ],
+      "next": "aircon",
+      "photo": 0,
+      "slug": "car-aircon-cleaning-cabin-filter",
+      "description": "Know what a cleaning package includes, check cabin filter fit and avoid paying twice for the same job at your next service.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.denso-am.eu/news/the-hidden-link-how-a-clogged-cabin-air-filter-strains-your-vehicles-a-c-compressor",
+        "https://toyota.com.ph/express-maintenance"
+      ],
+      "primary": "car aircon cleaning",
+      "related": [
+        "oilchange",
+        "shopcheck"
+      ]
+    },
+    {
+      "id": "memorycard",
+      "title": "How to choose a microSD card for a dashcam",
+      "category": "Buying guide",
+      "keywords": "dashcam how to choose a microsd card for a dashcam check capacity limits, write speed and endurance before buying a dashcam memory card. follow a worked example for the 70mai a510.",
+      "sections": [
+        [
+          "Check the camera before the memory card",
+          "Find the model on the camera itself and open its support page. Record the minimum and maximum capacity, minimum speed rating and any formatting instructions. Keep those details with you when comparing cards. A larger capacity is only useful when the camera supports it."
+        ],
+        [
+          "A concrete compatibility check",
+          "DDPAI specifies a maximum of 256 GB for the N2 Dual. A 512 GB card exceeds that limit. Check the manual for your exact model before choosing a capacity or speed class."
+        ],
+        [
+          "What the markings tell you",
+          "Samsung’s PRO Endurance data sheet distinguishes V10 and V30 sustained video write classes. They represent 10 and 30 MB/s respectively. A large advertised read speed describes a different task. For repeated recording, also check the endurance conditions and whether your use is covered by the card warranty."
+        ],
+        [
+          "How much footage will fit?",
+          "For an illustration, a combined 20 megabits per second uses about 9 decimal GB in an hour. A nominal 128 GB would give about 14 hours before overhead, protected files and reserved space. Actual retention depends on recording mode. Save important clips separately and verify playback after fitting a card."
+        ]
+      ],
+      "next": "repair",
+      "photo": 1,
+      "slug": "dashcam-microsd-card",
+      "description": "Check capacity limits, write speed and endurance before buying a dashcam memory card. Follow a worked example for the 70mai A510.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/2024_Samsung_Data_sheet_microSD_Card_PRO_Endurance_v.1.1_10139817902124.pdf#page=3",
+        "https://www.ddpai.com/ph/dash-cams/n2-dual/"
+      ],
+      "primary": "dashcam",
+      "related": [
+        "installcam",
+        "dashcam"
+      ]
+    },
+    {
+      "id": "oilchange",
+      "title": "Change oil in Pampanga — what does the quote include?",
+      "category": "Service guide",
+      "keywords": "change oil near me change oil in pampanga what does the quote include? compare engine oil specifications, quantity, oil filter and labor. check what is extra before booking a nearby change oil package.",
+      "sections": [
+        [
+          "Use your manual as the shopping list",
+          "Look up your exact engine, the oil specification and grade, the quantity for an oil and filter change, and the time or distance interval that applies to your driving. A model name may cover different engines. Ask the shop to identify the product it will use rather than relying on a description such as “fully synthetic.”"
+        ],
+        [
+          "Read the quantity line",
+          "Suppose the approved job requires 4.5 liters and the package includes four. Ask whether the shop bills half a liter or a full additional bottle and what happens to the remainder. At an illustrative ₱500 per liter, those options add ₱250 or ₱500. Use the quantity specified for your engine."
+        ],
+        [
+          "Separate routine work from extras",
+          "Toyota Philippines describes Express Maintenance as a scheduled service option. If you only want an oil change, ask what additional checks are bundled into the scheduled visit. Ask if the quote includes the oil filter, labor and any applicable consumables. Request separate prices for optional treatments."
+        ],
+        [
+          "Save the next service decision",
+          "Record the service date, odometer, oil product, quantity and filter reference on the invoice. Use the relevant maintenance schedule to set your next reminder. An example package for a different Toyota is not a schedule for your vehicle."
+        ]
+      ],
+      "next": "repair",
+      "photo": 0,
+      "slug": "change-oil-pampanga",
+      "description": "Compare engine oil specifications, quantity, oil filter and labor. Check what is extra before booking a nearby change oil package.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.toyota.com.ph/stories/when-to-replace-parts-and-components",
+        "https://toyota.com.ph/express-maintenance"
+      ],
+      "primary": "change oil near me",
+      "related": [
+        "shopcheck",
+        "airservice"
+      ]
+    },
+    {
+      "id": "gauge",
+      "title": "Choosing a tire pressure gauge for your car",
+      "category": "Buying guide",
+      "keywords": "tire inflator choosing a tire pressure gauge for your car compare pencil, dial and digital tire gauges by readability, valve access and accuracy. learn where to find the right cold pressure.",
+      "sections": [
+        [
+          "Find the value you need to read",
+          "Look at the vehicle’s tire information label or owner’s manual. Record the front and rear cold pressures and the units. They can differ. The pressure molded into a tire sidewall is not the recommended setting for your specific car."
+        ],
+        [
+          "Choose a display you can read at wheel height",
+          "A pencil gauge has a sliding scale. A dial lets you see a needle against graduations. A digital gauge can make the number easier to read, but check how it is powered and how to switch units. If a wheel cover crowds the valve, the angle of the head may matter more than screen size."
+        ],
+        [
+          "Ask about accuracy separately",
+          "A display that shows tenths of a PSI describes its resolution. Ask for the stated measurement tolerance near your normal pressure and a way to compare it against a calibrated reference. Repeated readings can agree with each other while still differing from the reference."
+        ],
+        [
+          "Check under comparable conditions",
+          "NHTSA describes a cold tire as one on a vehicle that has not been driven for at least three hours. Try the gauge before your first drive of the day. If two tools consistently disagree, have a tire professional check them before adjusting pressure by guesswork."
+        ]
+      ],
+      "next": "tires",
+      "photo": 2,
+      "slug": "tire-pressure-gauge",
+      "description": "Compare pencil, dial and digital tire gauges by readability, valve access and accuracy. Learn where to find the right cold pressure.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.nhtsa.gov/vehicle-safety/tires",
+        "https://www.michelin.com.ph/auto/advice/tire-pressure/inflate-tires"
+      ],
+      "primary": "tire inflator",
+      "related": [
+        "tiresbuy",
+        "alignment"
+      ]
+    },
+    {
+      "id": "shopcheck",
+      "title": "How to check an auto repair shop in Pampanga",
+      "category": "Service guide",
+      "keywords": "auto repair shop near me how to check an auto repair shop in pampanga use the dti service and repair search, compare written estimates and agree on a spending limit before leaving your vehicle at a shop.",
+      "sections": [
+        [
+          "Verify the branch behind the listing",
+          "A Facebook page, roadside sign and invoice may use different versions of a business name. Ask for the registered name and branch address. On the DTI Fair Trade Enforcement Bureau accreditation page, find Service and Repair Enterprises and use the accredited SRE search. Compare the entry with the location you intend to visit."
+        ],
+        [
+          "What a missing result means",
+          "Try the registered name instead of the public nickname. If the details still do not match, ask the shop for its current accreditation reference and check with DTI. A single unsuccessful search is insufficient grounds to make a public accusation. A matching record also cannot predict the quality of a particular repair."
+        ],
+        [
+          "Get one estimate you can compare",
+          "Ask two shops to quote the same diagnosis, part numbers, part condition, labor and warranty. Ask about teardown and reassembly charges if you decline the repair. If one price depends on a replacement assembly and the other on repairing a component, ask each shop to explain the difference."
+        ],
+        [
+          "Write the limit on the job order",
+          "“Diagnosis only up to ₱___, please send the findings and full quote before ordering parts.” Keep a copy, confirm the point of contact and agree on the next update. At pickup, compare each completed line with what you approved."
+        ]
+      ],
+      "next": "repair",
+      "photo": 0,
+      "slug": "auto-repair-shop-pampanga",
+      "description": "Use the DTI service and repair search, compare written estimates and agree on a spending limit before leaving your vehicle at a shop.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://fairtrade.dti.gov.ph/services/accreditation/"
+      ],
+      "primary": "auto repair shop near me",
+      "related": [
+        "airservice",
+        "airclean"
+      ]
+    },
+    {
+      "id": "detailcost",
+      "title": "Car detailing prices in Pampanga explained",
+      "category": "Car care",
+      "keywords": "car detailing price car detailing prices in pampanga explained separate interior cleaning, polishing and protection when comparing car detailing prices in pampanga. see how a starting quote can change.",
+      "sections": [
+        [
+          "Name the problem first",
+          "A musty cabin, dull paint and rough spots on the body call for different conversations. Ask for the smallest scope that addresses the problem you can describe. A full detailing bundle may include exterior work you did not intend to buy."
+        ],
+        [
+          "Split every quote into three lines",
+          "Request separate totals for the cabin, exterior preparation or polishing, and optional protection. BigBert’s historical menu shows why this matters. It separates a basic wash from a much more involved interior service. We have no verified Pampanga price range yet, so use the menu to identify tasks rather than set a budget."
+        ],
+        [
+          "Compare the same finish line",
+          "Imagine two sedan quotes. The first is ₱2,000 plus ₱700 for seat extraction and ₱300 for the trunk. The second is ₱2,850 including both. If you need all three tasks, the second saves ₱150. If you only need the original scope, paying for the bundle adds ₱850. These are examples, not local offers."
+        ],
+        [
+          "Set a limit before drop-off",
+          "Send photos of the problem and ask the shop to mark any amount subject to inspection. Agree that additional work needs your approval. Keep the written price and pickup time together so you can compare the whole job, including a second trip if the car must stay overnight."
+        ]
+      ],
+      "next": "detailing",
+      "photo": 0,
+      "slug": "car-detailing-price-pampanga",
+      "description": "Separate interior cleaning, polishing and protection when comparing car detailing prices in Pampanga. See how a starting quote can change.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://www.bigberts.com/pricelist/2023pricelistv1.pdf#page=1",
+        "https://gtechniq.com/ceramic-coating-scratch-resistance-compared/"
+      ],
+      "primary": "car detailing price",
+      "related": [
+        "interior",
+        "ceramic"
+      ]
+    },
+    {
+      "id": "drive",
+      "title": "Budget for a road trip from Pampanga",
+      "category": "Road trips",
+      "keywords": "fuel toll nlex gas rfid parking clark airport travel",
+      "sections": [
+        [
+          "Choose a single route",
+          "For a trip from San Fernando to Clark, start with the exact pickup point and destination. Check the distance in your map app. Use a round trip only when the return distance matches. For different routes, enter the combined distance and choose one way."
+        ],
+        [
+          "Use your own consumption",
+          "Divide the distance by your usual kilometers per liter and multiply by the pump price. A sample 100 km round trip at 10 km/L and ₱60/L uses 10 liters and costs ₱600 in fuel. These are example inputs, not a current pump price or a measured route."
+        ],
+        [
+          "Add each fee once",
+          "Check tolls in both directions for your vehicle class with the road operator. Confirm parking duration and overnight rules with the destination. With ₱200 in combined tolls and ₱50 for parking, the sample trip totals ₱850."
+        ],
+        [
+          "Avoid double counting",
+          "An RFID top-up funds your account. Counting the entire load and the toll again would overstate the trip cost. Keep the amount you need to load separate from the actual toll expense."
+        ],
+        [
+          "Give both routes the same finish line",
+          "For a Mexico to Angeles appointment, compare the exact pickup point and final parking entrance at the same intended departure time. Record each route’s distance and expected duration. If the destination is identical, leave equal parking costs out of the comparison."
+        ],
+        [
+          "Budget with two fuel economy figures",
+          "Suppose a local route runs 30 km at 10 km/L, while an expressway route runs 36 km at 15 km/L. At ₱60 per liter, fuel costs ₱180 and ₱144 respectively. The longer route saves ₱36 on fuel in this example. These invented inputs do not represent measured routes or traffic."
+        ],
+        [
+          "Find the price of the time saved",
+          "If the expressway toll were ₱100, its total would be ₱244. You would spend ₱64 extra. If that saved 20 minutes, the implied price of an hour saved would be ₱192. For a flexible errand you might prefer the local road. For an appointment, the time difference may matter more."
+        ],
+        [
+          "Run the numbers for your own car",
+          "Use the operator’s calculator for the actual toll. Run the trip calculator once per route and compare the totals. If you have no separate fuel economy records, start with the same value for both routes. Check whether a modest change would reverse your decision."
+        ]
+      ],
+      "next": "fuel",
+      "photo": 2,
+      "slug": "pampanga-road-trip-budget",
+      "description": "For a trip from San Fernando to Clark, start with the exact pickup point and destination.",
+      "status": "approved",
+      "updated": "2026-12-24",
+      "publishOn": "2026-12-24",
+      "sources": [
+        "https://mptdrivehub.com.ph/function/rfid-contactless-toll-fee-calculator-function",
+        "https://www.easytrip.ph/about-us/how-to-check-easytrip-rfid-card-load-balance"
+      ],
+      "primary": "nlex toll fee",
+      "related": [
+        "nlexfees",
+        "easytrip",
+        "phoneholder",
+        "jumpstarter"
+      ]
+    },
+    {
+      "id": "phoneholder",
+      "slug": "car-phone-holder",
+      "title": "Car phone holder guide for a secure fit",
+      "primary": "car phone holder",
+      "description": "Compare vent, dashboard and cup-holder mounts with your phone case and car interior in mind.",
+      "related": [
+        "dashcam",
+        "drive"
+      ],
+      "sections": [
+        [
+          "Start with a parked fit check",
+          "Sit in your usual driving position while parked. Hold a phone-sized piece of cardboard at the proposed location. Reject any position that blocks the road, instruments, controls or an airbag. Set navigation before leaving and pull over safely before making adjustments."
+        ],
+        [
+          "Vent clip or dashboard base?",
+          "A clip can move between cars, but a heavy phone may pull a loose vent downward. Compare the clip depth with the slat depth and check whether the vent can still open. For a dashboard base, check the surface texture, curvature and heat limits in the mount instructions. Avoid adhesive if the maker excludes your trim."
+        ],
+        [
+          "When a cup holder makes sense",
+          "A cup mount avoids attaching anything to trim. Check that the arm clears the shifter and parking brake. If you need to look down to read directions, use voice guidance or another position."
+        ],
+        [
+          "Measure with the case on",
+          "Measure the phone width and thickness with its case, then compare both with the cradle limits. Check side button clearance and room for the charging plug. For magnetic models, verify case compatibility and whether the matching ring is included."
+        ],
+        [
+          "Ask before ordering",
+          "“Will this clamp fit my phone with its case and my vent shape? Can you show the back of the clip and confirm the return terms if it slips?” If the car already displays navigation and the phone can stay secured, skip the mount."
+        ]
+      ],
+      "category": "Buying guide",
+      "keywords": "car phone holder accessories shopping",
+      "next": "repair",
+      "photo": 1,
+      "status": "approved",
+      "updated": "2026-12-27",
+      "publishOn": "2026-12-27",
+      "sources": []
+    },
+    {
+      "id": "jumpstarter",
+      "slug": "car-jump-starter",
+      "title": "Car jump starter guide for petrol and diesel vehicles",
+      "primary": "car jump starter",
+      "description": "Check vehicle compatibility, storage limits and clamp protection before buying a portable jump starter.",
+      "related": [
+        "batteryprice",
+        "delivery",
+        "inflator"
+      ],
+      "sections": [
+        [
+          "Decide whether a pack solves the problem",
+          "A portable pack can help with an occasional flat starter battery away from assistance. If the car repeatedly needs a boost, arrange a battery and charging-system test first. A jump starter cannot correct an underlying electrical fault."
+        ],
+        [
+          "Match the vehicle manual first",
+          "Check whether the vehicle permits a jump start, which battery and connection points it specifies, and the required voltage. Compare the pack maker’s engine limits for your exact fuel type and displacement. A petrol rating alone cannot establish diesel compatibility. For hybrids and EVs, follow the vehicle manual and never connect a pack to a traction battery."
+        ],
+        [
+          "Look beyond peak amps",
+          "Ask for the model manual showing reverse-polarity and short-circuit protection, clamp reach and rest periods between attempts. A headline capacity in mAh tells you little about fit. If the seller cannot supply a compatibility chart, leave that model off your shortlist."
+        ],
+        [
+          "Plan for Pampanga heat",
+          "Compare the permitted storage range with where you intend to keep the pack. A parked cabin can get very hot. Follow the manufacturer’s charging schedule and inspect the casing and leads. Never use a swollen or damaged pack or attempt to boost a leaking battery. Call for help if the battery condition is uncertain."
+        ],
+        [
+          "A question for the seller",
+          "“Which page of the manual covers my engine size, fuel type and battery voltage? Are the protected clamps included, and who handles a warranty claim locally?” Include any required charger in your total. If roadside assistance already meets your needs, check its coverage before buying."
+        ]
+      ],
+      "category": "Buying guide",
+      "keywords": "car jump starter accessories shopping",
+      "next": "repair",
+      "photo": 1,
+      "status": "approved",
+      "updated": "2026-12-27",
+      "publishOn": "2026-12-27",
+      "sources": []
+    }
+  ],
+  "listings": [],
+  "offers": [],
+  "tools": [
+    [
+      "fuel",
+      "Trip cost calculator",
+      "fuel",
+      "gas budget travel parking toll calculator",
+      "Estimate fuel, tolls and parking."
+    ],
+    [
+      "compare",
+      "Compare detailing quotes",
+      "clipboard-list",
+      "interior comparison quotes price",
+      "Compare three sedan packages."
+    ]
+  ]
+}
