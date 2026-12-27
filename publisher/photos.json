@@ -1,0 +1,177 @@
+{
+  "dashcam": {
+    "src": "/assets/dashcam.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Dash cam mounted below the rear-view mirror of a car being driven on a road",
+    "credit": "Photo by Nicole Logan on Unsplash"
+  },
+  "inflator": {
+    "src": "/assets/inflator.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Flat tire on an off-road vehicle with a lug wrench on the wheel",
+    "credit": "Photo by Quilia on Unsplash"
+  },
+  "phoneholder": {
+    "src": "/assets/phoneholder.jpg",
+    "w": "853",
+    "h": "1280",
+    "alt": "Phone in a holder mounted beside the steering wheel of a car",
+    "credit": "Photo by Michael Lock on Unsplash"
+  },
+  "jumpstarter": {
+    "src": "/assets/jumpstarter.jpg",
+    "w": "813",
+    "h": "1280",
+    "alt": "Red clamp beside the positive terminal cover of a car battery",
+    "credit": "Photo by Koons Automotive on Unsplash"
+  },
+  "vacuum": {
+    "src": "/assets/vacuum.jpg",
+    "w": "853",
+    "h": "1280",
+    "alt": "Workshop vacuum on a wheeled cart beside an open car door",
+    "credit": "Photo by ün LIU on Unsplash"
+  },
+  "washmenu": {
+    "src": "/assets/washmenu.jpg",
+    "w": "1280",
+    "h": "854",
+    "alt": "Red car covered in white soap foam during a wash",
+    "credit": "Photo by Erik Mclean on Unsplash"
+  },
+  "kitguide": {
+    "src": "/assets/kitguide.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Gray microfiber cloth resting on the hood of a dark car",
+    "credit": "Photo by GoGoNano on Unsplash"
+  },
+  "interior": {
+    "src": "/assets/interior.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Gloved hand holding a blue spray bottle inside a car",
+    "credit": "Photo by hazib pics on Unsplash"
+  },
+  "detailcost": {
+    "src": "/assets/detailcost.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Person using an electric polisher on the black paint of a car",
+    "credit": "Photo by RN Studiox Official on Unsplash"
+  },
+  "ceramic": {
+    "src": "/assets/ceramic.jpg",
+    "w": "1280",
+    "h": "1024",
+    "alt": "Water droplets on glossy blue car paint",
+    "credit": "Photo by Jimmy Blackwell on Unsplash"
+  },
+  "tiresbuy": {
+    "src": "/assets/tiresbuy.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Person in red gloves handling a car tire and wheel at a workshop machine",
+    "credit": "Photo by Mustafa Sheikhmouss on Unsplash"
+  },
+  "alignment": {
+    "src": "/assets/alignment.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Gloved hands holding a car wheel in a workshop",
+    "credit": "Photo by Jimmy Nilsson Masth on Unsplash"
+  },
+  "gauge": {
+    "src": "/assets/gauge.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Hands holding a pencil tire gauge near the valve of a muddy tire",
+    "credit": "Photo by Brendan Hollis on Unsplash"
+  },
+  "delivery": {
+    "src": "/assets/delivery.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Close-up of a car battery with cables connected to its terminals",
+    "credit": "Photo by Wesley Tingey on Unsplash"
+  },
+  "airservice": {
+    "src": "/assets/airservice.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Two air vents and a round gauge on a dark car dashboard",
+    "credit": "Photo by Olav Tvedt on Unsplash"
+  },
+  "airclean": {
+    "src": "/assets/airclean.jpg",
+    "w": "1280",
+    "h": "961",
+    "alt": "Round dashboard air vents above a car's climate control buttons",
+    "credit": "Photo by Obi on Unsplash"
+  },
+  "batteryprice": {
+    "src": "/assets/batteryprice.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Car battery beside the engine of an older car",
+    "credit": "Photo by William Liu on Unsplash"
+  },
+  "oilchange": {
+    "src": "/assets/oilchange.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Hand holding an oil dipstick and white cloth over a car engine",
+    "credit": "Photo by Erik Mclean on Unsplash"
+  },
+  "shopcheck": {
+    "src": "/assets/shopcheck.jpg",
+    "w": "1280",
+    "h": "646",
+    "alt": "Mechanics working on cars in a bright repair workshop",
+    "credit": "Photo by Mehmet Talha Onuk on Unsplash"
+  },
+  "installcam": {
+    "src": "/assets/installcam.jpg",
+    "w": "1280",
+    "h": "851",
+    "alt": "Silhouette of a camera mounted on a car windshield above a highway at sunset",
+    "credit": "Photo by leoon liang on Unsplash"
+  },
+  "memorycard": {
+    "src": "/assets/memorycard.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "A 64 GB microSD card leaning against a black SD card adapter",
+    "credit": "Photo by Barry A on Unsplash"
+  },
+  "nlexfees": {
+    "src": "/assets/nlexfees.jpg",
+    "w": "1280",
+    "h": "960",
+    "alt": "Aerial view of a wide highway leading to a toll plaza",
+    "credit": "Photo by Jamie Zhang on Unsplash"
+  },
+  "easytrip": {
+    "src": "/assets/easytrip.jpg",
+    "w": "1280",
+    "h": "720",
+    "alt": "Vehicles below a row of RFID lane signs, in black and white",
+    "credit": "Photo by Nile Pereira on Unsplash"
+  },
+  "clarkparking": {
+    "src": "/assets/clarkparking.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Cars in an airport parking lot with an airplane behind them",
+    "credit": "Photo by yeojin yun on Unsplash"
+  },
+  "drive": {
+    "src": "/assets/drive.jpg",
+    "w": "1280",
+    "h": "853",
+    "alt": "Two-lane road with white railings and palm trees under a blue sky",
+    "credit": "Photo by Mae De los Santos on Unsplash"
+  }
+}
